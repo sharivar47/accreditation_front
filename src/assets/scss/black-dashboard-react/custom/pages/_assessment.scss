@@ -1,0 +1,166 @@
+.assessment-history-wrapper {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+  .base-assessment{
+  display: flex;
+  text-align: end;
+  align-items: center;
+  justify-content: end;
+}
+  .hospital-name-wrapper {
+    border-radius: 10px 10px 0px 0px;
+  }
+  .font-size-small {
+    font-size: 0.9rem;
+  }
+  .bg-gray {
+    background: #eeeeee;
+  }
+  .border-dashed-green {
+    border: 1px dashed #3ea23f;
+  }
+  .border-dash-primary {
+    border: 1px dashed $primary;
+  }
+  .user-search-container {
+    position: relative;
+  }
+  .user-search-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    border: 1px solid #ddd;
+    padding: 0;
+    margin: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    background: white;
+    z-index: 1000;
+  }
+  .user-search-item {
+    padding: 8px;
+    cursor: pointer;
+  }
+.user-search-item:hover {
+  background: $primary;
+  color: $white;
+}
+
+.sanjeh-level {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.btn-sanjeh-level {
+  border: 1px solid #eeeeee;
+  background: #eeeeee;
+  border-radius: 5px;
+  padding: 5px 0px;
+  font-size: 0.9rem;
+}
+.btn-sanjeh-level.active {
+  color: #FFFFFF;
+  background: $primary;
+}
+.item-wrapper {
+  margin-top: 5px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.items-title {
+  font-weight: bold;
+  background: #007bff;
+  padding: 1px 10px;
+  border-radius: 8px 8px 0px 0px;
+  color: #FFFFFF;
+  align-items: center;
+  display: flex;
+  width: fit-content;
+}
+.item-list {
+  border: 1px solid #c3e0ff;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: .9rem;
+  text-align: right;
+  padding: 10px;
+  background: $light-blue;
+  width: 100%;
+  height: 310px;
+  overflow-y: scroll;
+}
+.item-list .item {
+  border-bottom: 1px dashed #d2d1d1;
+  padding: 5px 2px;
+  justify-content: space-between;
+  display: flex;
+}
+.item-list .item:last-child {
+  border-bottom: none;
+}
+.item-list .item:hover {
+  color: $primary;
+}
+.number-item {
+  font-size: 0.8rem;
+}
+.evaluation-step {
+  background: #e7faff;
+  padding: 5px 7px;
+  border-radius: 6px;
+}
+.institute-label {
+  background: #ddecf3;
+  padding: 8px 10px;
+  border-radius: 5px;
+  width: 100%;
+  font-weight: bold;
+  font-size: 0.9rem;
+  min-height: 39px;
+}
+.sanjeh-result {
+  width: 80px;
+}
+.sanjeh-column1 {
+  width: 170px;
+}
+.not-exist-style {
+justify-content: center;
+  width: 100%;
+  display: flex;
+  background: $light-blue;
+  border-radius: 5px;
+  padding: 10px;
+  color: #8b8b8b;
+  font-size: 0.9rem;
+}
+.null-baseAssessment {
+  font-size: 14px;
+  color: #8f8f8f;
+}
+.evaluator-role-message {
+  height: 100%;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  color: red;
+  font-size: 14px;
+}
+.btn-send-org {
+  margin-left: 5px;
+  margin-right: 5px;
+  color: white;
+  background: $primary;
+  border: none;
+  border-radius: 5px;
+  padding: 8px;
+  cursor: pointer;
+}

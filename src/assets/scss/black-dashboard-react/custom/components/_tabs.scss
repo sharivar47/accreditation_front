@@ -1,0 +1,67 @@
+.react-tabs__tab:focus:after {
+  background: none;
+}
+.react-tabs__tab-list {
+   border-bottom: none;
+  //text-align: center;
+}
+.react-tabs__tab {
+  background-color: inherit;
+  border: 1px solid $primary;
+  cursor: pointer;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.react-tabs__tab:hover {
+  color: $primary;
+  transition: 0.3s;
+}
+
+.react-tabs__tab--selected:hover {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.react-tabs__tab--selected {
+  background: $primary;
+  border: 1px solid $primary;
+  color: white;
+  border-radius: 0px;
+}
+
+.tab-head-container {
+  background: #fff;
+  padding: 10px;
+}
+.react-tabs__tab:first-child {
+  border-top-right-radius: 5px;
+  border-top-left-radius: 0px;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 0px;
+}
+
+.react-tabs__tab:last-child {
+  border-top-right-radius: 0px;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 5px;
+}
+.tab-content {
+  border-radius: 5px;
+  background: #e8f4ff;
+}
+.title-item {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.value-item {
+  font-size: 0.9rem;
+}
+.head-tab-content {
+  box-shadow: 2px 3px 4px 3px #c9c9c9;
+  border-radius: 5px;
+  color: white;
+  background: $primary;
+}

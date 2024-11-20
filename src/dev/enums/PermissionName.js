@@ -1,0 +1,20 @@
+export const PermissionName = {
+    viewAccreditation: "ViewEtebarDoreh",
+    viewEvaluationPlaning: "ViewEvaluation",
+    viewAxis: "ViewMehvar",
+    viewSubAxis: "ViewZirMehvar",
+    viewStandards: "ViewStandard",
+    viewMetric: "ViewSanjeh",
+    viewOrgMainPage: "ViewOrgMainPage",
+    viewOrgInfo: "ViweOrgInfoByStaffUser",
+    viewStaffMainPage: "ViewStaffMainPage",
+    viewUniversityMainPage: "ViewUniMainPage",
+    viewArzyabMainPage: "ViewArzyabMainPage",
+    viewEvaluationPackage: "ViewEvaluationField",
+    viewOrganizationUsers: "ViewOrgUserByOrgUser",
+    viewAllUsers: "GetAllUsers",
+    viewInternalAssessmentList: "ViewEvaluationByOrg",
+    isAdmin: "Admin",
+    viewOrgInfoByUniUser: "ViewOrgInfoByUniUser",
+    viewOrgInfoByStaffUser: "ViweOrgInfoByStaffUser"
+}
